@@ -104,7 +104,7 @@ if prompt := st.chat_input("Ask a question about your lease policies"):
                 policy_used = data["policy"]
                 
                 # Format response with policy citation
-                full_response = f"{answer}\n\n*Source: {policy_used}*"
+                full_response = f"{answer}\n\n*Analyzed Policies: {policy_used}*"
                 
                 # Display assistant response
                 with st.chat_message("assistant"):
