@@ -72,8 +72,8 @@
 import streamlit as st
 import requests
 
-# Replace with your actual AWS App Runner URL
-BACKEND_URL = "https://e423ew76vq.ap-southeast-1.awsapprunner.com/api/v1/chat"
+# Replace with your actual AWS App Runner URL   
+BACKEND_URL = "http://127.0.0.1:8000/api/v1/chat"
 
 st.set_page_config(page_title="LeaseMate Policy Agent", page_icon="🏠")
 st.title("🏠 LeaseMate Policy Assistant")
@@ -115,6 +115,3 @@ if prompt := st.chat_input("Ask a question about your lease policies"):
                 st.error("Error: Could not reach the policy assistant.")
         except Exception as e:
             st.error(f"Connection failed: {str(e)}")
-# if user_input := st.chat_input("Type your question..."):
-#     chat_with_kb(user_input)
-#     st.rerun()
