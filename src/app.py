@@ -73,7 +73,7 @@ import streamlit as st
 import requests
 
 # Replace with your actual AWS App Runner URL   
-BACKEND_URL = "http://127.0.0.1:8000/api/v1/chat"
+BACKEND_URL = "https://kawwaciq5e.ap-southeast-1.awsapprunner.com/api/v1/chat"
 
 st.set_page_config(page_title="LeaseMate Policy Agent", page_icon="🏠")
 st.title("🏠 LeaseMate Policy Assistant")
